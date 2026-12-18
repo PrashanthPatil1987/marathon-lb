@@ -1,0 +1,7 @@
+{"level": 3, "use": "personal", "core": "today's 3 habits: 30 min exercise, went to office, cleaned home; tick each, done count of 3, resets daily", "asked": "none", "theme": null, "manner": null, "build": "bike",
+ "ideas": [
+  {"name": "Three color tiles", "body": "keys: 3 tiles, one per habit, each fills its color when done", "move": "colors", "holds": "each tile's fill shows a habit done or open, hero count 2 of 3", "own": false, "ground": "#F4F1EA #E2DCCD #2F7D5B #E07A3F #3E6BC9, dark #17191D", "rows": "habit name, check ring at end", "fit": 5, "calm": false},
+  {"name": "Day level bar", "body": "level: 3-segment bar fills as habits get done, rows below", "move": "level", "holds": "segments filled = habits done", "own": false, "ground": "#EEF3EC #D6E4D2 #2E7D4F, dark #121A15", "rows": "checkbox, habit name, short meta", "fit": 4, "calm": false},
+  {"name": "Week of dots", "body": "dots: 7 days x 3 habits grid under today's ticks", "move": "dots", "holds": "each dot a habit on a day", "own": false, "ground": "#F3F2F7 #E1DFEC #5B4FC9, dark #16151E", "rows": "habit name with 7 dots", "fit": 3, "calm": false},
+  {"name": "Plain checklist", "body": "list: count headline and 3 tick rows", "move": "keys", "holds": "count of done today", "own": false, "ground": "#F5F5F2 #E6E6E0 #2F6FDB, dark #141518", "rows": "checkbox and name", "fit": 4, "calm": true}
+ ]}
